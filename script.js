@@ -17,9 +17,9 @@ const card = document.querySelector('#profile-card');
 const front = document.querySelector('#profile-front');
 const back = document.querySelector('#profile-back');
 flip.addEventListener('click', () => {
- const turned = card.classList.toggle('flipped');
- flip.setAttribute('aria-pressed', String(turned));
- front.inert = turned; back.inert = !turned;
- front.setAttribute('aria-hidden', String(turned)); back.setAttribute('aria-hidden', String(!turned));
- flip.textContent = turned ? '↻ Flip back to my profile' : '↻ Flip to see my skills & education';
+  const turned = card.classList.toggle('flipped');
+  flip.setAttribute('aria-pressed', String(turned));
+  front.inert = turned; back.inert = !turned;
+  front.setAttribute('aria-hidden', String(turned)); back.setAttribute('aria-hidden', String(!turned));
+  flip.textContent = turned ? '↻ Flip back to my profile' : '↻ Flip to see my skills & education';
 });
